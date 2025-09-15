@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import './App.css'
-
+import Header from './assets/components/Header'
+import './index.css'
 function App() {
 
   return (
-    <>
-    </>
+    <div>
+      <Header />
+    </div>
   )
 }
 
